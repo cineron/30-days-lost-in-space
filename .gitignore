@@ -1,0 +1,6 @@
+*.hex
+*.elf
+*.bin
+*.pyc
+.DS_Store
+build/
